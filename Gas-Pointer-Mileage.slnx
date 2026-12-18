@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Gas-Pointer-Mileage/Gas-Pointer-Mileage.vcxproj" Id="3831a872-74f7-45e2-9c06-191ff4378491" />
+</Solution>
