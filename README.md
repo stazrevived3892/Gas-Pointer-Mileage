@@ -1,26 +1,35 @@
 Gas Pointer Mileage Calculator
 
-A light console-based C++ application that calculates a vehicle's effiency for fuel 
-(miles per gallon) using pointer parameters and memory addresses to pass and update
-data across functions.
+A C++ console application that calculates a vehicle's fuel effiency in miles per gallon (MPG)
+using pointers and pass-by-address function calls.
 
 Overview
 
-This project was developed to demonstrate core C++ programming concepts,
-specifically focusing on pointer arithmetic, pass-by-reference/pointer parameters,
-and input validation in a practical, real-world scenario.
+This program prompts the user for a vehicle's fuel tank capacity and total driving range
+on a full tank. It passes memory addresses to modular helper functions to compute and display
+the resulting miles per gallon, demosntrating direct memory manipulation via pointer
+dereferencing.
 
-Key Features
+Key Concepts
 
-• Pointer-Driven Calculations: Uses pointers to access and modify mileage, fuel volume,
-and cost variables directly in memory.
-• Fuel Efficiency & Cost Analysis: Computes total miles traveled,
-average miles per gallon (MPG), and estimated fuel cost per mile.
-• Input Validation: Prevents invalid entries (such as negative values or division by zero)
-to ensure reliable console execution.
+- Pointers & Memory Addresses: Uses the address-of operation (&) to pass variable locations
+and the dereference oepration (*) to read and modify values directly in memory.
+- Modular Functions: Separates calculation logic (calculateMiles) from console output
+(displayResult)
+- Standard I/O: Utilizes cin/cout for user interaction
 
-Technologies Used
+Code Structure
 
-• Language: C++
-• IDE: Microsoft Visual Studio 2026
-• Version Control: Git & GitHub
+- calculateMiles(double* gallon, double* miles, double* milespergallon) -> Dereferences
+the input pointers to divide total miles by tank capacity and stores the quotient at the
+milespergallon memory address
+- displayResult(double* milespergallon) -> Reads the calculated MPG value from its pointer
+and prints the formatted result
+- main() -> Collects user input for tank capacity and range, invokes the helper functions,
+and terminates cleanly
+
+Example Output
+
+- Enter number of gallons the car can hold: 15
+- Enter the number of miles the car can drive in a full tank: 450
+- The vehicle gets 30 miles per gallon
